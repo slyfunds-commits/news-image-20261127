@@ -21,13 +21,12 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
 Pure-stdlib Python (zlib + struct PNG, no Pillow): `main.py` lays out a
 1024×1024 front page from `stories.json` + `numbers.json`; `draw.py`
 holds the canvas, a hand-built 5×7 bitmap font, flat vector icons and a
-dotted world map drawn from continent polygons. 29 stories, 8 regions,
+dotted world map drawn from continent polygons. 29 stories, 7 regions,
 a UTC timeline, a day-in-numbers strip, a map with numbered pins, briefs
 14–29, a date check of earlier-day exclusions, and a how-sure legend.
 Two runs write identical bytes.
 
-**Placeholder data:** `stories.json` and `numbers.json` currently hold
-placeholder 26 November watchlist items for layout testing only
-(`"placeholder": true`). The Saturday fill job replaces every story,
-number and date reference with real verified 27 November 2026 news
-before any submission. Never submit the placeholder page.
+**Status:** Filled with real verified 27 November 2026 news — 29 stories
+across 7 regions (Europe 7, Mideast 8, Asia 4, Americas 7, Africa 1,
+Oceania 1, World 1), every story checked against two outlets. No
+placeholder data remains.
